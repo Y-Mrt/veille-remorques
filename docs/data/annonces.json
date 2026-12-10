@@ -1,25 +1,281 @@
 {
-  "updated_at": "2026-12-10T16:25:15+01:00",
+  "updated_at": "2026-12-10T19:23:39+01:00",
   "last_run": {
-    "run_at": "2026-12-10T16:25:15+01:00",
-    "run": "matin",
+    "run_at": "2026-12-10T19:23:39+01:00",
+    "run": "soir",
     "status": "ok",
-    "message": "Captcha Leboncoin après la 1re recherche : annonces connues conservées, revérification partielle.",
-    "nb_en_ligne": 53,
-    "nb_nouvelles": 0
+    "message": "Blocage Leboncoin (erreurs 403) après 488 annonces ouvertes en détail : toutes les candidates publiées depuis le 07/12 et toutes les annonces connues ont été vérifiées, 1253 candidates plus anciennes non rouvertes.",
+    "nb_en_ligne": 61,
+    "nb_nouvelles": 13
   },
-  "last_ok_run_at": "2026-12-10T16:25:15+01:00",
+  "last_ok_run_at": "2026-12-10T19:23:39+01:00",
   "recommandations": [
     {
-      "id": "3311060903",
-      "raison": "Toujours la moins chère et l'une des plus proches (Moissac, ≈115 km) : PTAC 2500 kg indiqué, double essieu, plateau 4 × 2 m ; à restaurer, sans carte grise."
+      "id": "3326888712",
+      "raison": "La plus proche (Moissac, ≈115 km) et la moins chère : PTAC 2500 kg indiqué, double essieu, plancher 4 × 2 m, prix baissé à 500 € ; à restaurer, sans carte grise."
     },
     {
       "id": "3321041501",
-      "raison": "Aurillac (≈110 km), 1640 € : double essieu vu sur les photos, treuil électrique et rampes ; à restaurer mais avec carte grise."
+      "raison": "Aurillac (≈110 km), 1640 € : double essieu vu sur les photos, treuil et rampes, avec carte grise."
     }
   ],
   "annonces": [
+    {
+      "id": "3326888712",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Remorque porte voiture 2500 Kg",
+      "prix": 500,
+      "ville": "Moissac",
+      "departement": "82",
+      "distance_km": 115,
+      "date_publication": "2026-12-10T12:48:51+01:00",
+      "ptac_kg": 2500,
+      "ptac_source": "PTAC indiqué dans l'annonce",
+      "essieux": 2,
+      "carte_grise": "non",
+      "etat": "à restaurer",
+      "points": "Republication de l'annonce de Moissac (600 € → 500 €) : plancher 4 × 2 m, double essieu, poids à vide 950 kg ; photos de détail montrant un châssis rouillé à restaurer.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3326888712",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/7d/5e/05/7d5e05110016369b7933fe74c9297fbb1d18ccd6.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3325709138",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Vends remorque porte voiture",
+      "prix": 2200,
+      "ville": "Jumeaux",
+      "departement": "63",
+      "distance_km": 230,
+      "date_publication": "2026-12-08T11:37:38+01:00",
+      "ptac_source": "PTAC non indiqué, 2 essieux vus sur les photos",
+      "essieux": 2,
+      "rampes": true,
+      "etat": "bon",
+      "points": "Porte-voiture à rails bleu et blanc, tandem bien visible, rampes intégrées, plaque d'immatriculation.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3325709138",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/27/16/6d/27166dca8721bebbd7842d4b574a706c0cba946e.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3325960029",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Remorque plateau",
+      "prix": 2500,
+      "ville": "Loudun",
+      "departement": "86",
+      "distance_km": 300,
+      "date_publication": "2026-12-08T18:12:57+01:00",
+      "ptac_kg": 2970,
+      "ptac_source": "Déduit de l'annonce (poids à vide 570 kg + charge utile 2400 kg)",
+      "essieux": 2,
+      "rampes": true,
+      "etat": "ancien (1976), roulant",
+      "points": "Plateau 4,50 × 1,85–1,90 m avec rampe d'accès intégrée ; photos prises en intérieur, encombrées, essieux peu visibles.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3325960029",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/3a/56/a5/3a56a5f496e3dc28d1691fb4051646a35587937d.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3326491717",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Remorque porte voiture lidier double essieu 2500kg",
+      "prix": 2500,
+      "ville": "Villeneuve-lès-Avignon",
+      "departement": "30",
+      "distance_km": 390,
+      "date_publication": "2026-12-09T17:04:03+01:00",
+      "ptac_kg": 2500,
+      "ptac_source": "PTAC indiqué dans l'annonce",
+      "essieux": 2,
+      "freinage": true,
+      "treuil": true,
+      "rampes": true,
+      "etat": "bon",
+      "points": "Lider basculant galvanisé, plateau utile 3,94 × 1,90 m, 2 × 1300 kg, treuil, rampes amovibles et cales de roue fournies.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3326491717",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/93/4c/7c/934c7cbb2587e7b3d79f229b35babc87f454489e.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3326669734",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Remorque porte voiture",
+      "prix": 750,
+      "ville": "Bonnétable",
+      "departement": "72",
+      "distance_km": 470,
+      "date_publication": "2026-12-09T21:44:24+01:00",
+      "ptac_source": "PTAC non indiqué, 2 essieux vus sur les photos",
+      "essieux": 2,
+      "etat": "correct, chambre à air à prévoir",
+      "points": "Porte-voiture plateau alu/acier en tandem (une seule photo) ; une roue arrière gauche à réparer.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3326669734",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/21/cb/0a/21cb0a834c1424f3d3512218964fc7222b926aed.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3326614923",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Bonjour à vendre, plateau remorque voiture deux essieux",
+      "prix": 2000,
+      "ville": "Bonneval",
+      "departement": "28",
+      "distance_km": 470,
+      "date_publication": "2026-12-09T19:56:23+01:00",
+      "ptac_source": "PTAC non indiqué, 2 essieux vus sur les photos",
+      "essieux": 2,
+      "treuil": true,
+      "etat": "usagé",
+      "points": "Plateau basculant jaune type porte-engins avec treuil motorisé sur le timon ; tandem visible à l'arrière.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3326614923",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/99/87/64/998764172471a2a826c6fe4a8ea81df7b5146201.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3326668593",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Remorque porte voiture 2 essieux ptac 1980kg",
+      "prix": 2000,
+      "ville": "Roche",
+      "departement": "38",
+      "distance_km": 480,
+      "date_publication": "2026-12-09T21:42:00+01:00",
+      "ptac_kg": 1980,
+      "ptac_source": "PTAC indiqué dans l'annonce (1980 kg, ≈ 2 t)",
+      "essieux": 2,
+      "freinage": true,
+      "treuil": true,
+      "carte_grise": "oui",
+      "etat": "révisé (freins, éclairage LED, timon)",
+      "points": "Porte-voiture basculant noir, tandem bien visible, treuil électrique, pneus neufs 2026.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3326668593",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/17/35/ad/1735adf2fa99c0ef16b29ecd327787625927f0c3.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3326485194",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Remorque plateau",
+      "prix": 1500,
+      "ville": "Gap",
+      "departement": "05",
+      "distance_km": 560,
+      "date_publication": "2026-12-09T16:53:40+01:00",
+      "ptac_kg": 2100,
+      "ptac_source": "PTAC indiqué dans l'annonce (carte grise caravane 2100 kg)",
+      "essieux": 2,
+      "carte_grise": "oui",
+      "etat": "très bon",
+      "points": "Plateau alu 4,00 × 1,85 m sur châssis double essieu (roues jaunes) ; prix à débattre.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3326485194",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/a5/01/1d/a5011d42f4761874a7aeccf0004ba4b746b9f05b.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3325156752",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Porte voiture",
+      "prix": 2500,
+      "ville": "Vittel",
+      "departement": "88",
+      "distance_km": 720,
+      "date_publication": "2026-12-07T12:31:31+01:00",
+      "ptac_source": "PTAC non indiqué, 2 essieux vus sur les photos",
+      "essieux": 2,
+      "rampes": true,
+      "carte_grise": "oui",
+      "etat": "bon",
+      "points": "Porte-voiture Franc galvanisé, plateau tôle perforée, tandem visible, immatriculé.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3325156752",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/23/34/64/233464ec404bb7e5e3f50eee332e3e09fa97366f.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3326464477",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Remorque porte voiture 2700kg",
+      "prix": 2000,
+      "ville": "Lille",
+      "departement": "59",
+      "distance_km": 800,
+      "date_publication": "2026-12-09T16:24:46+01:00",
+      "ptac_kg": 2700,
+      "ptac_source": "PTAC indiqué dans l'annonce",
+      "essieux": 2,
+      "carte_grise": "oui (belge)",
+      "etat": "usagé (2006)",
+      "points": "Plateau basculant tôle alu sur tandem bien visible ; papiers belges et certificat de conformité.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3326464477",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/2e/dc/3b/2edc3bd058c0d987788f8bdc7cadd6793c09adad.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3325811367",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Plateau porte voiture",
+      "prix": 650,
+      "ville": "Clary",
+      "departement": "59",
+      "distance_km": 800,
+      "date_publication": "2026-12-08T15:16:38+01:00",
+      "ptac_source": "PTAC non indiqué, 2 essieux vus sur les photos",
+      "essieux": 2,
+      "carte_grise": "non",
+      "etat": "travaux à prévoir",
+      "points": "Photo avec une Clio chargée, tandem visible ; freins, éclairage, 4 pneus et roulements à refaire, ni carte grise ni plaque.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3325811367",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/2b/8e/d9/2b8ed9d1321763c6f55e493b2219105b0fe4c392.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3326750599",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Plateau voiture",
+      "prix": 1100,
+      "ville": "Hesdin-la-Forêt",
+      "departement": "62",
+      "distance_km": 800,
+      "date_publication": "2026-12-10T07:20:00+01:00",
+      "ptac_source": "PTAC non indiqué, 2 essieux vus sur les photos",
+      "essieux": 2,
+      "etat": "usagé, 4 pneus neufs",
+      "points": "Plateau 4,5 × 1,9 m basculant par pompe hydraulique manuelle, tandem visible ; plancher bois usé.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3326750599",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/19/c0/9a/19c09a82984c48643d7be4545d41f920198526f6.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
+    {
+      "id": "3325413951",
+      "first_seen": "2026-12-10T19:23:39+01:00",
+      "titre": "Plateau voiture",
+      "prix": 2500,
+      "ville": "Licques",
+      "departement": "62",
+      "distance_km": 860,
+      "date_publication": "2026-12-07T18:48:59+01:00",
+      "ptac_source": "PTAC non indiqué, 2 essieux vus sur les photos",
+      "essieux": 2,
+      "treuil": true,
+      "etat": "bon, pneus et éclairage neufs",
+      "points": "Plateau basculant galvanisé, tandem bien visible, treuil sur le timon.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3325413951",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/34/7e/d6/347ed6c46ac4300dc0ed20ab72673a73f0f06490.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T19:23:39+01:00",
+      "en_ligne": true
+    },
     {
       "id": "3324805175",
       "first_seen": "2026-12-07T17:14:50+01:00",
@@ -38,7 +294,7 @@
       "points": "Plateau artisanal sur châssis de caravane double essieu, très grand (utile 5 × 2,5 m) ; tandem bien visible sur les photos, plateau acier noir.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3324805175",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ee/07/66/ee07667ab3723311c16170ac446ce063fa2f01d9.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -59,7 +315,7 @@
       "points": "Caillaud de 1974, plateau 3,55 × 1,80 m, PV 740 kg, rampes ; 2 essieux visibles, mais le vendeur précise que les essieux caoutchouc sont à refaire ou changer avant usage.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3324719511",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/c2/39/37/c2393725d104bf294ded8a6b5f2f313766dab5fc.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -78,7 +334,7 @@
       "points": "Plateau acier à rails, tandem visible sur la 3e photo ; annonce très courte. En Corse (Cap Corse) : traversée en ferry nécessaire.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3324997584",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/d7/1d/95/d71d9586dde6bbcab6e23da1162e61fa6f9a0267.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -98,7 +354,7 @@
       "points": "Plateau PAM à rails tôle, double essieu bien visible, treuil manuel à l'avant, roue de secours ; aspect usagé.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3304081836",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/ee/4e/0a/ee4e0aadd79d7b8cff49227dc316ab008de54bcc.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -119,7 +375,7 @@
       "points": "Plateau acier 3,34 x 1,76 m à restaurer, treuil électrique fourni, rampes ; tandem visible sous l'aile arrière.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3321041501",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/68/37/47/6837472e586c3b12229bfdc9ee9027286a727bdf.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -139,7 +395,7 @@
       "points": "Porte-voiture IBI 1999 galvanisé, 2 essieux, CU 1500 kg ; plaque constructeur visible. Prix ferme.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3323191000",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/57/4d/26/574d261982b49b556dce2cfb799e58a8dcd3af06.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true,
       "carte_grise": "non précisé"
     },
@@ -159,27 +415,7 @@
       "points": "Plateau acier galvanisé à rampes intégrées, double essieu bien visible, roue de secours.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3323418375",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/53/f8/61/53f8619423a4d4989cdb57b48a91af852f4d84e6.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
-      "en_ligne": true
-    },
-    {
-      "id": "3323170152",
-      "first_seen": "2026-12-04T19:26:42+01:00",
-      "titre": "Remorque plateau porte voiture",
-      "prix": 2000,
-      "ville": "Cysoing",
-      "departement": "59",
-      "distance_km": 790,
-      "date_publication": "2026-12-04T12:41:00+01:00",
-      "ptac_kg": 2500,
-      "ptac_source": "PTAC indiqué dans l'annonce",
-      "essieux": 2,
-      "treuil": true,
-      "etat": "bon",
-      "points": "Plateau Satellite 1993 galvanisé, basculement hydraulique, treuil mécanique, roue de secours ; 2 essieux visibles.",
-      "url": "https://www.leboncoin.fr/ad/equipement_auto/3323170152",
-      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/51/0d/56/510d560e2e508afb20750a58f26594825e662150.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -200,7 +436,7 @@
       "points": "Porte-voiture R.S.A, plaque PTAC 2500 kg lisible, photos avec une voiture chargée.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3323013732",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/92/49/97/924997c882fafd4ceb3282e8130f55d85cbbca57.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -220,7 +456,7 @@
       "points": "Châssis BERRY 1981 double essieu ressoudé, plateau ~5 x 2 m à finir ; projet de restauration.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3322111388",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/c5/e8/51/c5e8515b6aa6c3768ed41ea9e443bb76390132f0.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -239,7 +475,7 @@
       "points": "Porte-voiture galvanisé à rampes, tandem visible sur les photos.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3321528488",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/b8/00/93/b80093e2c3eb956f1ecce0dbdba3cdf88fac779c.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -257,7 +493,7 @@
       "points": "Grand plateau Eduard en tandem, plancher bois ; pas de rampes visibles sur les photos (à prévoir pour charger une voiture).",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3322315466",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/25/e3/11/25e311d7edf8e00d1a0b82837441010c5ab38f08.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -278,7 +514,7 @@
       "points": "Ancien plateau double essieu, plancher bois à refaire (non fourni), freins et feux à reprendre.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3319925301",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/44/e0/80/44e080b7b85885639865e385552716641960d6ab.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true,
       "ptac_kg": 2700
     },
@@ -298,7 +534,7 @@
       "points": "Plateau artisanal à planches/rampes, 2 essieux bien visibles ; annonce très succincte.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3321909420",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/fa/d6/4d/fad64df1e626945c91c868d54019176ffc9e6bee.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -320,7 +556,7 @@
       "points": "Plateau acier à 2 essieux, PV 550 kg, treuil manuel, feux OK ; photos avec une Opel Meriva chargée. Carte grise étrangère, prix ferme.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3322814888",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/0f/14/e3/0f14e34dee594ad72f11c51bb0a39af67fc4b01e.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -339,7 +575,7 @@
       "points": "Porte-voiture RSA galvanisé à 2 essieux, basculant avec rampes ; plaque constructeur en photo mais illisible.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3322736000",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/df/05/3d/df053d0d3b911f89603df52850a942f0f81286e1.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -359,7 +595,7 @@
       "points": "Plateau Eduard P4 4,06 × 2,00 m, roues sous plateau (plancher à 72 cm), bâche et ridelles démontables. Polyvalente plutôt que porte-voiture pur : prévoir des rampes.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3320335473",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/4b/8c/cb/4b8ccba0bc4b99be0f22ffc20b665b71cd820f4b.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -378,27 +614,7 @@
       "points": "Plateau acier rouillé, rampe intégrée, ridelles latérales ; 2 essieux bien visibles.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3320486874",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/20/5d/9d/205d9db8dc8c30af63e614d9805625d9a12cd255.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
-      "en_ligne": true
-    },
-    {
-      "id": "3311060903",
-      "first_seen": "2026-11-28T19:49:45+01:00",
-      "titre": "Remorque porte voiture 2500 Kg",
-      "prix": 600,
-      "ville": "Moissac",
-      "departement": "82",
-      "distance_km": 115,
-      "date_publication": "2026-11-16T21:10:02+01:00",
-      "ptac_kg": 2500,
-      "ptac_source": "PTAC indiqué dans l'annonce",
-      "essieux": 2,
-      "carte_grise": "non (absente)",
-      "etat": "à restaurer",
-      "points": "Plancher 4 × 2 m, double essieu, 2 pneus quasi neufs, PV 950 kg. Photos : châssis très rouillé, à restaurer entièrement ; sans carte grise.",
-      "url": "https://www.leboncoin.fr/ad/equipement_auto/3311060903",
-      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/d6/76/71/d67671a05a1e658d7f5e54695232b6aaaf638257.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -416,7 +632,7 @@
       "points": "Porte-voiture à rails, 2 essieux bien visibles sur les photos ; description très succincte (« peut charger lourd »).",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3311305262",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/b3/00/e1/b300e1da59b5157b2c8a98ab3ae14028b7517327.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -435,7 +651,7 @@
       "points": "Plateau galvanisé à rails avec rampes intégrées, 2 essieux visibles ; vente ou échange.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3311435596",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/68/4a/9c/684a9c35deadd8e4d9ee5701287200b9005d16b8.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -455,45 +671,7 @@
       "points": "Plateau 3,48 × 1,79 m (int.), double essieu freiné, ridelles basses ; prix 2 000 € HT soit 2 400 € TTC (vendeur pro).",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3316266037",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/54/55/bb/5455bb79a16c96669147025435196b4a28e3f1b7.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
-      "en_ligne": true
-    },
-    {
-      "id": "3316362154",
-      "first_seen": "2026-11-28T19:49:45+01:00",
-      "titre": "Plateau porte-véhicule",
-      "prix": 2500,
-      "ville": "Dammard",
-      "departement": "02",
-      "distance_km": 645,
-      "date_publication": "2026-11-23T16:31:52+01:00",
-      "ptac_kg": 3500,
-      "ptac_source": "PTAC indiqué dans l'annonce",
-      "essieux": 2,
-      "carte_grise": "papiers allemands",
-      "etat": "bon, joint de pompe hydraulique à changer",
-      "points": "Plateau basculant à rails perforés, 2 essieux, 4 pneus et feux neufs ; pompe hydraulique qui fuit.",
-      "url": "https://www.leboncoin.fr/ad/equipement_auto/3316362154",
-      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/42/3c/e5423c017a532f00f83664046e308a6c73538bf0.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
-      "en_ligne": true
-    },
-    {
-      "id": "3317342592",
-      "first_seen": "2026-11-28T19:49:45+01:00",
-      "titre": "Remorque porte voiture",
-      "prix": 2500,
-      "ville": "Courpignac",
-      "departement": "17",
-      "distance_km": 185,
-      "date_publication": "2026-11-25T08:37:53+01:00",
-      "ptac_kg": 3500,
-      "ptac_source": "PTAC indiqué dans l'annonce",
-      "etat": "robuste",
-      "points": "Porte-voiture 3,5 t de 5,50 × 2,50 m, plateau à rails tôle striée ; description courte, 2 photos.",
-      "url": "https://www.leboncoin.fr/ad/equipement_auto/3317342592",
-      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/45/c8/4f/45c84fadd42a2d3447268f2976a3cc7192d1923e.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -511,7 +689,7 @@
       "points": "Plateau métallique bi-essieu avec ridelles grillagées amovibles (hautes à l'avant et à l'arrière) ; 2 essieux bien visibles.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3317693752",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/35/24/34/35243429da77f191e1bdd1ac9e2397f1bd36b09f.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -532,7 +710,7 @@
       "points": "Barthélemy basculant hydraulique 6,20 m (utile 4,50 × 1,90 m), treuil manuel, 4 pneus neufs ; manque 2 durites de frein. Prix négociable.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3318843044",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/74/de/bb/74debb61bd641504524a773596b59c065b879f2c.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -552,7 +730,7 @@
       "points": "Plateau plat 3,60 × 2,06 m bois antidérapant, 2 essieux, PV 590 kg ; pas de rampes visibles (plateau court pour une grande berline).",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3319412052",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/5f/86/28/5f86288bf91745500a07a55bf75304b8cc3ae6c9.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -571,7 +749,7 @@
       "points": "Porte-voiture double essieu, 1,90 m de large, 5 m flèche comprise ; une seule photo (2 essieux visibles), sans carte grise, prix à négocier.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3319613386",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/2b/c7/41/2bc741fd0d243e1c55091caea1533f8ba35a8201.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -592,7 +770,7 @@
       "points": "Plateau plat 4,37 x 1,76 m (plaque : PV 400 kg, PTAC 2500 kg), tandem visible ; freinage neuf, faisceau électrique en parfait état, 2 pneus offerts. Pas de rampes visibles.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3306851380",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/55/af/e8/55afe8efc2b298590a5c66d4a4ba15f68d17b671.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -610,7 +788,7 @@
       "points": "Plateau UFAC galvanisé basculant (vérin hydraulique neuf), charge utile 1600 kg ; photos prises dans l'herbe, plateau un peu oxydé. Vente ou échange.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3307362673",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/eb/d8/e8/ebd8e8f08c77480719e1e8365f617e107cd7f2e4.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -631,7 +809,7 @@
       "points": "Plateau porte-voiture galvanisé en tandem, photographié chargé d'un combi VW ; treuil manuel à l'avant, 2 rampes amovibles, roue jockey.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3306217306",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/a5/a8/c3/a5a8c3d02fef7f83bde1c38005979fd03098a519.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -651,7 +829,7 @@
       "points": "Plateau basculant hydraulique (pompe) en tandem, treuil électrique 2 t avec télécommande à l'avant ; une seule photo.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3306154477",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/15/ab/49/15ab498d6e55911f244379cf848d7dfad88511da.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -672,7 +850,7 @@
       "points": "Remorque Atlas à rails galvanisés, 2 essieux bien visibles, longueur réglable, PV 620 kg. Modèle ancien.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3304613293",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/63/70/4e/63704e9667cda97953996c32fe0501a2a6fe5cf8.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -692,7 +870,7 @@
       "points": "Porte-voiture Ifor Williams galvanisé à rails perforés, double essieu bien visible, rampe intégrée, aspect propre.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3305792813",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/19/c1/e0/19c1e05c8c75ad399a0f344184f193df5a0864df.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -712,7 +890,7 @@
       "points": "Plateau porte-voiture à rails, double essieu visible avec une voiture chargée dessus, rampes. Photos = captures d'écran de petite taille.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3305996792",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/2f/16/13/2f16133231dfb7e8f0a32a7c20faff18cdf22a59.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -731,7 +909,7 @@
       "points": "Plateau porte-voiture acier à rails, 2 essieux bien visibles, roue de secours. Annonce très succincte (2 photos).",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3305170855",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f9/1c/58/f91c58b5296e39c37dd7a785cbd5275bd858dc0d.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -749,7 +927,7 @@
       "points": "Châssis noir/jaune tandem, rampes alu fournies (posées à côté), usure d'usage. Description non lue (blocage Leboncoin pendant ce passage) : informations issues du titre et des photos.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3299827178",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/bf/1b/18/bf1b18c42f46bc8cc7b711d4486782a760c1c66d.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -770,7 +948,7 @@
       "points": "Lider basculante deux essieux, PTAC 2 500 kg / CU 1 920 kg ; 4 pneus neufs, treuil neuf, feux de gabarit neufs, antivol. Photos non contrôlées (captures d'écran indisponibles), données issues du texte.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3298660310",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/c4/aa/cd/c4aacd16bb2cd71e50598c9c48616fe2180663e1.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -790,7 +968,7 @@
       "points": "Long plateau galvanisé (7 m annoncés) à plancher en caillebotis, double essieu freiné, pneus neufs ; pas de rampes visibles.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3225012342",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/9a/34/ad/9a34add661910364500e1c73788b0b2719c98d6a.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -810,7 +988,7 @@
       "points": "Plateau basculant UFAC galvanisé sur tandem, vérin manuel, timon long. Freinage HS à prévoir.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3213706827",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/63/45/6d/63456dc78cdf73cbbf11bc1b373300ab1570841f.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -829,7 +1007,7 @@
       "points": "UFAG de 1974 reconditionnée, PTC 2100 kg, basculante, 2 rails + plancher douglas, plateau 4 x 1,84 m, pneus et jantes neufs.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3163601020",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/38/f9/69/38f969965495b9e485472e28c0e2306d1c602837.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -849,7 +1027,7 @@
       "points": "Lider double essieu galvanisé à rampes intégrées, photo avec une Peugeot chargée, roue de secours.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3187095287",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/c8/ae/38/c8ae3814cc8bc65ec38181acab915b134d2df09f.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -869,7 +1047,7 @@
       "points": "Plateau 4 x 2,18 m (1,72 m entre garde-boues), PV 500 kg, freinage neuf, timon récent, électricité neuve.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3293047707",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/7d/82/b5/7d82b59c1331efdbda08e20745d27b5c57884ff6.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -889,7 +1067,7 @@
       "points": "AMCA Noval 400 x 190 double essieu, 2 t, carte grise à jour.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3217200969",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/9e/31/d7/9e31d7403306e8cb3baabecd033ce54f04c85c6f.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -910,28 +1088,7 @@
       "points": "UFAC basculant, treuil électrique, pneus et moyeux neufs ; seul défaut : rattrapage du frein à inertie à régler. Prix négociable.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3274976630",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/08/6c/53/086c53ad85e74f4e7125e3103c93b888a1b443ca.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
-      "en_ligne": true
-    },
-    {
-      "id": "3172203193",
-      "first_seen": "2026-10-28T23:54:45+01:00",
-      "titre": "Remorque double essieux plateau basculante",
-      "prix": 2490,
-      "ville": "Saint-Claude",
-      "departement": "39",
-      "distance_km": 610,
-      "date_publication": "2026-10-10T10:31:13+02:00",
-      "ptac_kg": 2000,
-      "ptac_source": "PTAC indiqué dans l'annonce",
-      "essieux": 2,
-      "treuil": true,
-      "carte_grise": "non mentionnée",
-      "etat": "très bon",
-      "points": "Plateau 3,60 x 1,90 m à basculement hydraulique et treuil, PV 530 kg, 2 essieux.",
-      "url": "https://www.leboncoin.fr/ad/equipement_auto/3172203193",
-      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/83/50/d0/8350d057f2b34eca1efc7ec8b20b2a11bde2dcdc.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -954,7 +1111,7 @@
       "points": "Porte-voiture basculant double essieu, freiné, treuil manuel, rampes intégrées, 4 pneus neufs, carte grise.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3289194637",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f5/47/88/f547884dcbaaa1f071c15c42e2500a44905b961d.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -975,7 +1132,7 @@
       "points": "Plateau basculant hydraulique (pompe manuelle), PTAC 2000 kg, CU ≈ 1600 kg, simple essieu freiné à inertie, roue de secours.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3293234733",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/6b/4b/2b/6b4b2b5d1fe0df995ddde3789d75058790a42e86.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -996,7 +1153,7 @@
       "points": "Remise en ligne le 30/10 : double essieu, plateau basculant hydraulique 4,20 x 1,90 m, PV 495 kg, PTC 2 075 kg, treuil, rampe intégrée, carte grise au nom du vendeur.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3260563931",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/b9/cf/bb/b9cfbb3fdee7e7d3094b9a70a526a1c330923bbf.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true,
       "ptac_kg": 2075
     },
@@ -1016,7 +1173,7 @@
       "points": "Porte-voiture galvanisé à rails avec rampes, 2 essieux bien visibles, immatriculé. Roue jockey à remplacer.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/2978420253",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/f6/a2/e7/f6a2e736440d44dac8e5dcc915275593b24c8168.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true,
       "rampes": true
     },
@@ -1038,7 +1195,7 @@
       "points": "Plateau porte-voiture Almeras (1980) 3,75 x 1,80 m, simple essieu, freinage refait à neuf, 2 pneus neufs. Attention : la description indique « Prix : 1 600 € » (affiché 1 400 €).",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3218851124",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/df/92/6b/df926b850417f74307f2d911c1b09e903c8d21ca.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -1059,7 +1216,7 @@
       "points": "Plateau métallique perforé avec rampes d'accès et treuil ; roues en tandem visibles sous le plateau. Probablement le même vendeur que l'annonce 3323013732.",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3234553714",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/0b/a3/18/0ba318ca20c98f38fb0fac8c29573173cecaad12.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
     },
     {
@@ -1080,8 +1237,29 @@
       "points": "Plateau Saris 400 x 200 de 2003, 2 essieux, plancher neuf, rampes avec logement, roue jockey automatique. Vendu par un professionnel (Morvan Remorques).",
       "url": "https://www.leboncoin.fr/ad/equipement_auto/3292975972",
       "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/06/1a/c0/061ac063d2425ec9deab1bfaf32546f5486354ef.jpg?rule=ad-large",
-      "last_seen": "2026-12-10T16:25:15+01:00",
+      "last_seen": "2026-12-10T19:23:39+01:00",
       "en_ligne": true
+    },
+    {
+      "id": "3323170152",
+      "first_seen": "2026-12-04T19:26:42+01:00",
+      "titre": "Remorque plateau porte voiture",
+      "prix": 2000,
+      "ville": "Cysoing",
+      "departement": "59",
+      "distance_km": 790,
+      "date_publication": "2026-12-04T12:41:00+01:00",
+      "ptac_kg": 2500,
+      "ptac_source": "PTAC indiqué dans l'annonce",
+      "essieux": 2,
+      "treuil": true,
+      "etat": "bon",
+      "points": "Plateau Satellite 1993 galvanisé, basculement hydraulique, treuil mécanique, roue de secours ; 2 essieux visibles.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3323170152",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/51/0d/56/510d560e2e508afb20750a58f26594825e662150.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T16:25:15+01:00",
+      "en_ligne": false,
+      "retiree_le": "2026-12-10T19:23:39+01:00"
     },
     {
       "id": "3321532498",
@@ -1356,6 +1534,67 @@
       "last_seen": "2026-11-30T19:25:45+01:00",
       "en_ligne": false,
       "retiree_le": "2026-12-03T19:22:55+01:00"
+    },
+    {
+      "id": "3311060903",
+      "first_seen": "2026-11-28T19:49:45+01:00",
+      "titre": "Remorque porte voiture 2500 Kg",
+      "prix": 600,
+      "ville": "Moissac",
+      "departement": "82",
+      "distance_km": 115,
+      "date_publication": "2026-11-16T21:10:02+01:00",
+      "ptac_kg": 2500,
+      "ptac_source": "PTAC indiqué dans l'annonce",
+      "essieux": 2,
+      "carte_grise": "non (absente)",
+      "etat": "à restaurer",
+      "points": "Plancher 4 × 2 m, double essieu, 2 pneus quasi neufs, PV 950 kg. Photos : châssis très rouillé, à restaurer entièrement ; sans carte grise.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3311060903",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/d6/76/71/d67671a05a1e658d7f5e54695232b6aaaf638257.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T16:25:15+01:00",
+      "en_ligne": false,
+      "retiree_le": "2026-12-10T19:23:39+01:00"
+    },
+    {
+      "id": "3316362154",
+      "first_seen": "2026-11-28T19:49:45+01:00",
+      "titre": "Plateau porte-véhicule",
+      "prix": 2500,
+      "ville": "Dammard",
+      "departement": "02",
+      "distance_km": 645,
+      "date_publication": "2026-11-23T16:31:52+01:00",
+      "ptac_kg": 3500,
+      "ptac_source": "PTAC indiqué dans l'annonce",
+      "essieux": 2,
+      "carte_grise": "papiers allemands",
+      "etat": "bon, joint de pompe hydraulique à changer",
+      "points": "Plateau basculant à rails perforés, 2 essieux, 4 pneus et feux neufs ; pompe hydraulique qui fuit.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3316362154",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/42/3c/e5423c017a532f00f83664046e308a6c73538bf0.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T16:25:15+01:00",
+      "en_ligne": false,
+      "retiree_le": "2026-12-10T19:23:39+01:00"
+    },
+    {
+      "id": "3317342592",
+      "first_seen": "2026-11-28T19:49:45+01:00",
+      "titre": "Remorque porte voiture",
+      "prix": 2500,
+      "ville": "Courpignac",
+      "departement": "17",
+      "distance_km": 185,
+      "date_publication": "2026-11-25T08:37:53+01:00",
+      "ptac_kg": 3500,
+      "ptac_source": "PTAC indiqué dans l'annonce",
+      "etat": "robuste",
+      "points": "Porte-voiture 3,5 t de 5,50 × 2,50 m, plateau à rails tôle striée ; description courte, 2 photos.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3317342592",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/45/c8/4f/45c84fadd42a2d3447268f2976a3cc7192d1923e.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T16:25:15+01:00",
+      "en_ligne": false,
+      "retiree_le": "2026-12-10T19:23:39+01:00"
     },
     {
       "id": "3318693022",
@@ -2580,6 +2819,28 @@
       "retiree_le": "2026-11-28T19:49:45+01:00"
     },
     {
+      "id": "3172203193",
+      "first_seen": "2026-10-28T23:54:45+01:00",
+      "titre": "Remorque double essieux plateau basculante",
+      "prix": 2490,
+      "ville": "Saint-Claude",
+      "departement": "39",
+      "distance_km": 610,
+      "date_publication": "2026-10-10T10:31:13+02:00",
+      "ptac_kg": 2000,
+      "ptac_source": "PTAC indiqué dans l'annonce",
+      "essieux": 2,
+      "treuil": true,
+      "carte_grise": "non mentionnée",
+      "etat": "très bon",
+      "points": "Plateau 3,60 x 1,90 m à basculement hydraulique et treuil, PV 530 kg, 2 essieux.",
+      "url": "https://www.leboncoin.fr/ad/equipement_auto/3172203193",
+      "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/83/50/d0/8350d057f2b34eca1efc7ec8b20b2a11bde2dcdc.jpg?rule=ad-large",
+      "last_seen": "2026-12-10T16:25:15+01:00",
+      "en_ligne": false,
+      "retiree_le": "2026-12-10T19:23:39+01:00"
+    },
+    {
       "id": "3284780694",
       "first_seen": "2026-10-28T23:54:45+01:00",
       "titre": "Remorque plateau porte voiture",
@@ -2728,6 +2989,14 @@
     }
   ],
   "runs": [
+    {
+      "run_at": "2026-12-10T19:23:39+01:00",
+      "run": "soir",
+      "status": "ok",
+      "message": "Blocage Leboncoin (erreurs 403) après 488 annonces ouvertes en détail : toutes les candidates publiées depuis le 07/12 et toutes les annonces connues ont été vérifiées, 1253 candidates plus anciennes non rouvertes.",
+      "nb_en_ligne": 61,
+      "nb_nouvelles": 13
+    },
     {
       "run_at": "2026-12-10T16:25:15+01:00",
       "run": "matin",
